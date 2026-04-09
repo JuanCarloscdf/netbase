@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Identify.API/Identify.API.csproj" />
+    <Project Path="src/Identify.Application/Identify.Application.csproj" />
+    <Project Path="src/Identify.Domain/Identify.Domain.csproj" />
+    <Project Path="src/Identify.Infrastructure/Identify.Infrastructure.csproj" />
+  </Folder>
+</Solution>
